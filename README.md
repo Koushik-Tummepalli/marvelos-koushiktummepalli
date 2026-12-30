@@ -19,7 +19,7 @@ The Features
  - Friday - Stark Assistant
  - Doombot AI
  - Spidey-Tracker
- - SHEILD Datebase
+ - S.H.I.E.L.D. Database
  - Veronica Scans
  - Games webpage
  - Sokovia Accords
